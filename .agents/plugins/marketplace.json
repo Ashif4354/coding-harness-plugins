@@ -1,0 +1,20 @@
+{
+  "name": "coding-harness-plugins",
+  "interface": {
+    "displayName": "Coding Harness Plugins"
+  },
+  "plugins": [
+    {
+      "name": "coding-harness-plugins",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
