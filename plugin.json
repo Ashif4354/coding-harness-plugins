@@ -8,5 +8,6 @@
     "name": "DarkGlance"
   },
   "license": "Apache-2.0",
+  "logo": "assets/icon.png",
   "keywords": ["skills", "agent-skills", "coding-agents", "productivity"]
 }

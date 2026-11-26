@@ -83,6 +83,7 @@ plugin.json                         portable manifest, read by Codex and Antigra
 .cursor-plugin/plugin.json          Cursor manifest
 .cursor-plugin/marketplace.json     Cursor marketplace
 .agents/plugins/marketplace.json    Codex marketplace
+assets/icon.png                     plugin icon, shared by every manifest
 ```
 
 ## Adding a skill
