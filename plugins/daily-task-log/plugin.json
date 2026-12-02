@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "daily-task-log",
+  "displayName": "Daily Task Log",
+  "version": "1.1.0",
+  "description": "Appends a one-line summary of every agent turn to ~/.daily-tasks/<YYYYMMDD>.txt, giving one daily work log across every coding agent you use.",
+  "author": {
+    "name": "DarkGlance"
+  },
+  "license": "Apache-2.0",
+  "logo": "assets/icon.png",
+  "keywords": [
+    "skills",
+    "agent-skills",
+    "coding-agents",
+    "productivity",
+    "work-log"
+  ]
+}

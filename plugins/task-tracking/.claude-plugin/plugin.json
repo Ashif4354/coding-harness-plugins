@@ -1,0 +1,17 @@
+{
+  "name": "task-tracking",
+  "version": "1.1.0",
+  "description": "Keeps long-running tasks resumable across sessions and harnesses, with a per-task directory of progress, decisions, backlog, rejected plans, prompts and references under ~/.task-tracking/.",
+  "author": {
+    "name": "DarkGlance"
+  },
+  "license": "Apache-2.0",
+  "icon": "assets/icon.png",
+  "keywords": [
+    "skills",
+    "agent-skills",
+    "coding-agents",
+    "productivity",
+    "task-tracking"
+  ]
+}

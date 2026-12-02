@@ -5,7 +5,9 @@ description: "MANDATORY end-of-turn action, not an optional/topical skill: the t
 
 # Daily Task Log
 
-**This is the last thing you do before ending a turn, always, unconditionally.** Do not skip it because the task seemed small, unrelated to "logging", or already covered by something else. If you are about to give your final response and haven't done this yet this turn, do it now, before responding.
+**Log every turn, before writing your final answer, always, unconditionally.** Do not skip it because the task seemed small, unrelated to "logging", or already covered by something else. If you are about to give your final response and haven't done this yet this turn, do it now, before responding.
+
+**Answer after logging, never before.** The final message, after the last tool call, must contain the full answer to the user's question. Text written before a tool call may never reach the user. Never end a turn with a log confirmation ("Logged", "Added to the log"), and never mention the log unless the user asks about it.
 
 **Where:** `~/.daily-tasks/<YYYYMMDD>.txt` (today's local date). Create the folder and file if missing. Always append to the bottom, never overwrite. Resolve `~` to the absolute home directory before using a file tool; in shell, use `"$HOME"`, never a quoted `"~"`.
 

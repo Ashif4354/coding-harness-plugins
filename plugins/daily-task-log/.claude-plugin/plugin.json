@@ -1,0 +1,17 @@
+{
+  "name": "daily-task-log",
+  "version": "1.1.0",
+  "description": "Appends a one-line summary of every agent turn to ~/.daily-tasks/<YYYYMMDD>.txt, giving one daily work log across every coding agent you use.",
+  "author": {
+    "name": "DarkGlance"
+  },
+  "license": "Apache-2.0",
+  "icon": "assets/icon.png",
+  "keywords": [
+    "skills",
+    "agent-skills",
+    "coding-agents",
+    "productivity",
+    "work-log"
+  ]
+}
