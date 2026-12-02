@@ -17,7 +17,7 @@ Each skill ships as its own plugin, so you can install either one or both.
 ### Claude Code
 
 ```bash
-claude plugin marketplace add <owner>/coding-harness-plugins
+claude plugin marketplace add Ashif4354/coding-harness-plugins
 claude plugin install task-tracking@coding-harness-plugins
 claude plugin install daily-task-log@coding-harness-plugins
 ```
@@ -25,7 +25,7 @@ claude plugin install daily-task-log@coding-harness-plugins
 ### Codex
 
 ```bash
-codex plugin marketplace add <owner>/coding-harness-plugins
+codex plugin marketplace add Ashif4354/coding-harness-plugins
 codex plugin add task-tracking@coding-harness-plugins
 codex plugin add daily-task-log@coding-harness-plugins
 ```
@@ -33,7 +33,7 @@ codex plugin add daily-task-log@coding-harness-plugins
 ### Cursor
 
 - **Team marketplace** (Teams/Enterprise): Dashboard → Plugins & MCPs → Add Marketplace →
-  Import from Repo → `https://github.com/<owner>/coding-harness-plugins`.
+  Import from Repo → `https://github.com/Ashif4354/coding-harness-plugins`.
 - **Local:** symlink each plugin folder you want to `~/.cursor/plugins/local/<plugin>`
   (for example `plugins/task-tracking` → `~/.cursor/plugins/local/task-tracking`),
   then run **Developer: Reload Window**.
@@ -43,7 +43,7 @@ Then open **Customize** in the sidebar, find each plugin and select **Install**.
 ### Antigravity
 
 ```bash
-git clone https://github.com/<owner>/coding-harness-plugins
+git clone https://github.com/Ashif4354/coding-harness-plugins
 agy plugin install ./coding-harness-plugins/plugins/task-tracking
 agy plugin install ./coding-harness-plugins/plugins/daily-task-log
 ```
@@ -51,7 +51,7 @@ agy plugin install ./coding-harness-plugins/plugins/daily-task-log
 ### Any other Agent Skills compatible tool
 
 ```bash
-npx skills add <owner>/coding-harness-plugins
+npx skills add Ashif4354/coding-harness-plugins
 ```
 
 Or copy the folders under `plugins/*/skills/` into your tool's skills directory.
