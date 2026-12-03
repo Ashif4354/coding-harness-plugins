@@ -18,16 +18,16 @@ Each skill ships as its own plugin, so you can install either one or both.
 
 ```bash
 claude plugin marketplace add Ashif4354/coding-harness-plugins
-claude plugin install task-tracking@coding-harness-plugins
-claude plugin install daily-task-log@coding-harness-plugins
+claude plugin install task-tracking@darkglance
+claude plugin install daily-task-log@darkglance
 ```
 
 ### Codex
 
 ```bash
 codex plugin marketplace add Ashif4354/coding-harness-plugins
-codex plugin add task-tracking@coding-harness-plugins
-codex plugin add daily-task-log@coding-harness-plugins
+codex plugin add task-tracking@darkglance
+codex plugin add daily-task-log@darkglance
 ```
 
 ### Cursor
